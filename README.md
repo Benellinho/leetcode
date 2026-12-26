@@ -27,3 +27,4 @@ Problemas resolvidos como parte do desafio diário do LeetCode:
 | [921. Minimum Add to Make Parentheses Valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) | Medium | [JavaScript](Medium/Minimum-Make-Parentheses-Valid.js) |
 | [1385. Find the Distance Value Between Two Arrays](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) | Easy | [JavaScript](Easy/Distance-Between-Two-Arrays.js) |
 | [3736. Minimum Moves to Equal Array Elements III](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-iii/) | Easy | [JavaScript](Easy/Min%20Moves%20to%20Equal.js) |
+| [3842. Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Easy | [JavaScript](Easy/Toggle%20Light%20Bulbs.js) |
